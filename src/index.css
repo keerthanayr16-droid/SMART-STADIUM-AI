@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background: radial-gradient(circle at 18% 0%, #0f2557 0%, #070e23 48%, #040814 100%);
+    min-height: 100vh;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+}
+
+/* Custom utility classes for stadium glassmorphism */
+.glass-panel {
+  background: linear-gradient(155deg, rgba(19, 36, 82, 0.72) 0%, rgba(10, 20, 48, 0.85) 100%);
+  border: 1px solid rgba(96, 165, 250, 0.16);
+  box-shadow: 0 14px 36px -14px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(14px);
+}
+
+.glass-card {
+  background: linear-gradient(160deg, rgba(22, 42, 92, 0.62) 0%, rgba(11, 22, 52, 0.78) 100%);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  box-shadow: 0 10px 26px -12px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+}
+
+.glass-card-hover {
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.glass-card-hover:hover {
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.36);
+  box-shadow: 0 16px 32px -12px rgba(14, 165, 233, 0.22);
+}
+
+/* High contrast & Large text accessibility helpers */
+.a11y-large-text {
+  font-size: 112%;
+}
+
+.a11y-high-contrast .glass-panel,
+.a11y-high-contrast .glass-card {
+  background: #030712 !important;
+  border-color: #38bdf8 !important;
+  border-width: 2px !important;
+}
+
+.a11y-high-contrast {
+  color: #ffffff !important;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.5);
+}
